@@ -1,0 +1,26 @@
+# Keeps the profile page (README.md) matching brok3nbydesign.com: once a day, and on demand
+# (Actions → Sync profile with website → Run workflow). Reads only the website's public data.
+name: Sync profile with website
+on:
+  schedule:
+    - cron: "17 11 * * *"   # every day, 11:17 UTC (early morning Eastern)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build-readme.mjs
+      - name: Save if anything changed
+        run: |
+          if git diff --quiet README.md; then echo "Already matches the website"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Profile: sync with brok3nbydesign.com"
+          git push
