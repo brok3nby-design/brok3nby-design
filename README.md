@@ -29,11 +29,27 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 - **[Graffiti](https://github.com/brok3nby-design/graffiti-guestbook)** — A guestbook for any website. Visitors draw a tiny picture, sign their name and pick a square on a shared wall. ([code](https://github.com/brok3nby-design/graffiti-guestbook) · [try it](https://graffiti.brok3nbydesign.com/?draw=1))
 - **Squint** — Spots the copy-paste line you forgot to change. Select a few look-alike lines and Squint underlines the odd one out, with the fix right beside it. *Coming soon.*
 - **lastgood** — Remembers the last command that worked in each project. When it stops working, it shows what changed since. *Coming soon.*
+- **SoloPulse** — One calm view of every repo you run on your own. See which issues and pull requests need you, pick a focus for the week, and get a progress update ready to post. *Coming soon.*
+- **Release Narrator** — Drafts your changelog, release notes and posts from what you actually finished. You approve every word. *Coming soon.*
 
 ### Studio Updates
 <!-- UPDATES-START -->
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
+
+**16 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A batch of new animations and a little polish on how the cards look.
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A fresh look for the start of each day, smoother pacing into the big moments, and a few small fixes.
+- [The Relative](https://brok3nbydesign.com/games/the-relative): A big writing day: the first act drafted to the end and the second well under way, plus a full set of new room and prop art.
+- [Graffiti](https://brok3nbydesign.com/graffiti): A new version of the guestbook is live, with easier ways to browse and find signatures.
+
+**15 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A little extra polish on how the cards look.
+- [The Relative](https://brok3nbydesign.com/games/the-relative): Comic-style close-ups, a round of funnier writing, and the whole game mapped out from start to finish.
+
+**14 Dec 2026**
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A friendlier start for new players and a big round of quality-of-life polish.
+- [The Relative](https://brok3nbydesign.com/games/the-relative): A scene's art finished and in the game, plus the first close-up views of items.
 
 **13 Dec 2026**
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A big round of new features and new voice lines across the courtroom.
@@ -54,15 +70,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Bigger trials across several chapters, and a new mix of smaller cases woven through the days.
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Fresh art arriving, plus polish for smaller screens.
 - [Under the Radar](https://brok3nbydesign.com/games/under-the-radar): Quiet progress behind the scenes.
-
-**9 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A big round of plain-words help across the whole game, plus new ways to look back over your past work.
-
-**8 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Easier reading: a bigger, clearer close-up view with read-aloud, plus plain-words help notes and a replay button.
-
-**7 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A fresh new moment between hearings, plus bigger, clearer verdict screens.
 
 <!-- UPDATES-END -->
 
