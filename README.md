@@ -27,7 +27,7 @@ Not in active development right now; picked back up when inspiration strikes.
 Small free tools for other makers. Each one does one job well. → [brok3nbydesign.com/workshop](https://brok3nbydesign.com/workshop)
 
 - **[Graffiti](https://github.com/brok3nby-design/graffiti-guestbook)** — A guestbook for any website. Visitors draw a tiny picture, sign their name and pick a square on a shared wall. ([code](https://github.com/brok3nby-design/graffiti-guestbook) · [try it](https://graffiti.brok3nbydesign.com/?draw=1))
-- **Squint** — Spots the copy-paste line you forgot to change. Select a few look-alike lines and Squint underlines the odd one out, with the fix right beside it. *Coming soon.*
+- **[Squint](https://github.com/brok3nby-design/squint)** — Spots the copy-paste line you forgot to change. Select a few look-alike lines and Squint underlines the odd one out, with the fix right beside it. ([code](https://github.com/brok3nby-design/squint) · [try it](https://github.com/brok3nby-design/squint/releases/latest/download/index.html))
 - **lastgood** — Remembers the last command that worked in each project. When it stops working, it shows what changed since. *Coming soon.*
 - **SoloPulse** — One calm view of every repo you run on your own. See which issues and pull requests need you, pick a focus for the week, and get a progress update ready to post. *Coming soon.*
 - **Release Narrator** — Drafts your changelog, release notes and posts from what you actually finished. You approve every word. *Coming soon.*
@@ -36,6 +36,19 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 <!-- UPDATES-START -->
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
+
+**19 Dec 2026**
+- workshop: A new free tool on the Workshop: Squint, for spotting copy-paste mistakes in code.
+
+**18 Dec 2026**
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Clearer guidance through the biggest courtroom moments.
+- [The Relative](https://brok3nbydesign.com/games/the-relative): A full round of script polish, and fresh character art coming in.
+
+**17 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): New trailer cuts are coming together.
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Smoother pacing going into the big moments.
+- [The Relative](https://brok3nbydesign.com/games/the-relative): A milestone day: the whole story is now drafted from start to finish, and new character art is coming in.
+- [Pocket Wilds](https://brok3nbydesign.com/games/pocket-wilds): A little world planning behind the scenes.
 
 **16 Dec 2026**
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A batch of new animations and a little polish on how the cards look.
@@ -56,24 +69,9 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Trailers sorted and tidied.
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A new gameplay trailer, plus softer, smoother companion portraits.
 
-**12 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): New hand-made scenes and fresh art for the smaller cases.
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Trailers rebuilt with the latest look, plus more voice work.
-
-**11 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A new opening film and hand-made scenes ahead of the big trials.
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A fresh colour pass across the whole game.
-- [Speck](https://brok3nbydesign.com/games/speck): Redrawn, busier towns and a big round of polish and fixes.
-- [Pocket Wilds](https://brok3nbydesign.com/games/pocket-wilds): An early test of a fresh art style.
-
-**10 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Bigger trials across several chapters, and a new mix of smaller cases woven through the days.
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Fresh art arriving, plus polish for smaller screens.
-- [Under the Radar](https://brok3nbydesign.com/games/under-the-radar): Quiet progress behind the scenes.
-
 <!-- UPDATES-END -->
 
 ### Follow along
-[X](https://x.com/brok3nbydesign) · [Bluesky](https://bsky.app/profile/brok3nbydesign.bsky.social) · [TikTok](https://www.tiktok.com/@brok3nbydesign) · [YouTube](https://www.youtube.com/@Brok3n-j8j) · [itch.io](https://brok3nbydesign.itch.io/) · [Field Notes](https://brok3nbydesign.com/follow) · [Press kit](https://brok3nbydesign.com/press)
+[X](https://x.com/brok3nbydesign) · [Bluesky](https://bsky.app/profile/brok3nbydesign.bsky.social) · [TikTok](https://www.tiktok.com/@brok3nbydesign) · [YouTube](https://www.youtube.com/@Brok3n-bydesign) · [itch.io](https://brok3nbydesign.itch.io/) · [Field Notes](https://brok3nbydesign.com/follow) · [Press kit](https://brok3nbydesign.com/press)
 
 Questions, press or collaborations: [info.brok3n@gmail.com](mailto:info.brok3n@gmail.com)
