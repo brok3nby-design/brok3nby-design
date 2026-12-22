@@ -37,6 +37,13 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**21 Dec 2026**
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): The courtroom feels more alive, with clearer wording on screen and a round of voice polish.
+
+**20 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): New card frames and a calmer, cleaner look across the table.
+- [The Relative](https://brok3nbydesign.com/games/the-relative): A big building day: the opening days now play start to finish, many on their finished backgrounds, with more character art on the way.
+
 **19 Dec 2026**
 - workshop: A new free tool on the Workshop: Squint, for spotting copy-paste mistakes in code.
 
@@ -59,15 +66,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 **15 Dec 2026**
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A little extra polish on how the cards look.
 - [The Relative](https://brok3nbydesign.com/games/the-relative): Comic-style close-ups, a round of funnier writing, and the whole game mapped out from start to finish.
-
-**14 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A friendlier start for new players and a big round of quality-of-life polish.
-- [The Relative](https://brok3nbydesign.com/games/the-relative): A scene's art finished and in the game, plus the first close-up views of items.
-
-**13 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A big round of new features and new voice lines across the courtroom.
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Trailers sorted and tidied.
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A new gameplay trailer, plus softer, smoother companion portraits.
 
 <!-- UPDATES-END -->
 
