@@ -37,6 +37,10 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**22 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): Smoother moving card art, and clearer card details across the screens.
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A fresh look for the biggest courtroom days, and a big round of new voice work.
+
 **21 Dec 2026**
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): The courtroom feels more alive, with clearer wording on screen and a round of voice polish.
 
@@ -62,10 +66,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A fresh look for the start of each day, smoother pacing into the big moments, and a few small fixes.
 - [The Relative](https://brok3nbydesign.com/games/the-relative): A big writing day: the first act drafted to the end and the second well under way, plus a full set of new room and prop art.
 - [Graffiti](https://brok3nbydesign.com/graffiti): A new version of the guestbook is live, with easier ways to browse and find signatures.
-
-**15 Dec 2026**
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A little extra polish on how the cards look.
-- [The Relative](https://brok3nbydesign.com/games/the-relative): Comic-style close-ups, a round of funnier writing, and the whole game mapped out from start to finish.
 
 <!-- UPDATES-END -->
 
