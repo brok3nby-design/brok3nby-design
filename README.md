@@ -37,6 +37,16 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**24 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The new gameplay trailer is on the game's website, where you can also sign up for an email when the Steam page opens.
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A new practice round to help players learn, and a round of polish.
+- [WRFM Radio](https://brok3nbydesign.com/games/wrfm): New video: WRFM 97.1 in 60 seconds, the radio station for people who code.
+
+**23 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A fresh look for the game's website, and work on a new gameplay trailer.
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A big round of new voice work, and clearer wording in the courtroom.
+- [The Relative](https://brok3nbydesign.com/games/the-relative): More rooms built, finished art going in, and new voice lines.
+
 **22 Dec 2026**
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): Smoother moving card art, and clearer card details across the screens.
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A fresh look for the biggest courtroom days, and a big round of new voice work.
@@ -54,18 +64,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 **18 Dec 2026**
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Clearer guidance through the biggest courtroom moments.
 - [The Relative](https://brok3nbydesign.com/games/the-relative): A full round of script polish, and fresh character art coming in.
-
-**17 Dec 2026**
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): New trailer cuts are coming together.
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Smoother pacing going into the big moments.
-- [The Relative](https://brok3nbydesign.com/games/the-relative): A milestone day: the whole story is now drafted from start to finish, and new character art is coming in.
-- [Pocket Wilds](https://brok3nbydesign.com/games/pocket-wilds): A little world planning behind the scenes.
-
-**16 Dec 2026**
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A batch of new animations and a little polish on how the cards look.
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A fresh look for the start of each day, smoother pacing into the big moments, and a few small fixes.
-- [The Relative](https://brok3nbydesign.com/games/the-relative): A big writing day: the first act drafted to the end and the second well under way, plus a full set of new room and prop art.
-- [Graffiti](https://brok3nbydesign.com/graffiti): A new version of the guestbook is live, with easier ways to browse and find signatures.
 
 <!-- UPDATES-END -->
 
