@@ -37,6 +37,9 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**25 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The game's website now has sound: try the glass dice, the playable hand and the card pack.
+
 **24 Dec 2026**
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The new gameplay trailer is on the game's website, where you can also sign up for an email when the Steam page opens.
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A new practice round to help players learn, and a round of polish.
@@ -60,10 +63,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 
 **19 Dec 2026**
 - workshop: A new free tool on the Workshop: Squint, for spotting copy-paste mistakes in code.
-
-**18 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Clearer guidance through the biggest courtroom moments.
-- [The Relative](https://brok3nbydesign.com/games/the-relative): A full round of script polish, and fresh character art coming in.
 
 <!-- UPDATES-END -->
 
