@@ -41,6 +41,7 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The game's website now has sound: try the glass dice, the playable hand and the card pack.
 
 **24 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The game's page here has a new trailer, new screenshots, new text and a button for the Steam reminder.
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The new gameplay trailer is on the game's website, where you can also sign up for an email when the Steam page opens.
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A new practice round to help players learn, and a round of polish.
 - [WRFM Radio](https://brok3nbydesign.com/games/wrfm): New video: WRFM 97.1 in 60 seconds, the radio station for people who code.
