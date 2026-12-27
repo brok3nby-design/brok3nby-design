@@ -37,8 +37,20 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**27 Dec 2026**
+- studio: Out of Nowhere has its own page now: surprise games, small tools and a few loose ideas.
+- studio: The studio desk has its own page now, with a lot more room to poke around.
+- studio: The Games page is sorted better, and there is a new corner for things that turn up out of nowhere.
+- [Party Wall](https://brok3nbydesign.com/games/party-wall): Meet Party Wall, a small story game about two siblings and the wall between them. It has its own page now.
+
+**26 Dec 2026**
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): New settings, larger text sizes and a calmer main menu.
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Clearer screens, and a round of polish.
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): New rewards for players to earn.
+
 **25 Dec 2026**
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The game's website now has sound: try the glass dice, the playable hand and the card pack.
+- studio: Studio Updates has a new timeline: pick a day from the past month to see what moved.
 
 **24 Dec 2026**
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The game's page here has a new trailer, new screenshots, new text and a button for the Steam reminder.
@@ -57,13 +69,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 
 **21 Dec 2026**
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): The courtroom feels more alive, with clearer wording on screen and a round of voice polish.
-
-**20 Dec 2026**
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): New card frames and a calmer, cleaner look across the table.
-- [The Relative](https://brok3nbydesign.com/games/the-relative): A big building day: the opening days now play start to finish, many on their finished backgrounds, with more character art on the way.
-
-**19 Dec 2026**
-- workshop: A new free tool on the Workshop: Squint, for spotting copy-paste mistakes in code.
 
 <!-- UPDATES-END -->
 
