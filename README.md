@@ -37,7 +37,14 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**28 Dec 2026**
+- [Party Wall](https://brok3nbydesign.com/games/party-wall): Party Wall's opening is clearer now, and easier to settle into.
+- studio: The About page has a new layout, and almost everything on the desk in there now opens something. Have a poke around.
+
 **27 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): More polish for the big moments at the table and on the score screen.
+- studio: The Studio Updates page has a redrawn timeline, and several games have new covers.
+- studio: The About page has a new room: somebody is at the desk, and the things on the walls open up. One of them isn't on the list.
 - studio: Out of Nowhere has its own page now: surprise games, small tools and a few loose ideas.
 - studio: The studio desk has its own page now, with a lot more room to poke around.
 - studio: The Games page is sorted better, and there is a new corner for things that turn up out of nowhere.
@@ -66,9 +73,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 **22 Dec 2026**
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): Smoother moving card art, and clearer card details across the screens.
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A fresh look for the biggest courtroom days, and a big round of new voice work.
-
-**21 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): The courtroom feels more alive, with clearer wording on screen and a round of voice polish.
 
 <!-- UPDATES-END -->
 
