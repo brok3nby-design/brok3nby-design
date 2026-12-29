@@ -18,6 +18,8 @@ Lifelong gamer, single dad, full-time tech. I design, direct, and build everythi
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune) — *Bend the roll. Cheat fate.* A tactile roguelike built around five glass dice, risky combinations, and a masked fortune-teller who never gives you the whole truth.
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench) — *Even a bowl of soup can land someone in front of a judge.* A pixel-art courtroom game: read the evidence, question defendants, and decide who walks and who serves a sentence.
 - [The Relative](https://brok3nbydesign.com/games/the-relative) — A point-and-click adventure about an ordinary week that refuses to stay ordinary.
+- [Party Wall](https://brok3nbydesign.com/games/party-wall) — *You got half the house. She got the light switch.* A small, funny story game about two siblings, one house, and the brick wall down the middle of it.
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker) — *Everybody on the lake got the wrong parcel.* A silly game about parcels, boats and people who should have checked the label.
 
 ### On the shelf
 Not in active development right now; picked back up when inspiration strikes.
@@ -36,6 +38,10 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 <!-- UPDATES-START -->
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
+
+**29 Dec 2026**
+- studio: Flow Programming has its own page now. Follow one idea around a glowing brain, from first thought to finished game.
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): Meet Return to Sinker, a silly game about parcels, boats and people who should have checked the label. It has its own page now.
 
 **28 Dec 2026**
 - [Party Wall](https://brok3nbydesign.com/games/party-wall): Party Wall's opening is clearer now, and easier to settle into.
@@ -69,10 +75,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A fresh look for the game's website, and work on a new gameplay trailer.
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A big round of new voice work, and clearer wording in the courtroom.
 - [The Relative](https://brok3nbydesign.com/games/the-relative): More rooms built, finished art going in, and new voice lines.
-
-**22 Dec 2026**
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): Smoother moving card art, and clearer card details across the screens.
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A fresh look for the biggest courtroom days, and a big round of new voice work.
 
 <!-- UPDATES-END -->
 
