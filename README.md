@@ -39,7 +39,19 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**30 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): Some of the cards are bigger now, and easy to read at a glance.
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A new Gallery, for looking back at people you've met and films you've seen.
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): A lot more of the cast can talk now, and more voices are on the way.
+- studio: Share the Updates page or a game's page, and the link now shows its own picture.
+- studio: On a busy day, the big card on the Studio Updates page shows each game's cover and name.
+
 **29 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A warmer glow on the table, and a round of new voice lines.
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A round of voice polish.
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): Lots of building, and some of the cast can talk now.
+- studio: There's a new page called How the studio works. Follow an idea around a small model of the studio.
+- studio: The Studio Updates page has a new voice, and a button that shows you a random older update.
 - studio: Flow Programming has its own page now. Follow one idea around a glowing brain, from first thought to finished game.
 - [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): Meet Return to Sinker, a silly game about parcels, boats and people who should have checked the label. It has its own page now.
 
@@ -70,11 +82,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The new gameplay trailer is on the game's website, where you can also sign up for an email when the Steam page opens.
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A new practice round to help players learn, and a round of polish.
 - [WRFM Radio](https://brok3nbydesign.com/games/wrfm): New video: WRFM 97.1 in 60 seconds, the radio station for people who code.
-
-**23 Dec 2026**
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A fresh look for the game's website, and work on a new gameplay trailer.
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A big round of new voice work, and clearer wording in the courtroom.
-- [The Relative](https://brok3nbydesign.com/games/the-relative): More rooms built, finished art going in, and new voice lines.
 
 <!-- UPDATES-END -->
 
