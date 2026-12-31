@@ -17,7 +17,7 @@ Lifelong gamer, single dad, full-time tech. I design, direct, and build everythi
 ### On the workbench
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune) — *Bend the roll. Cheat fate.* A tactile roguelike built around five glass dice, risky combinations, and a masked fortune-teller who never gives you the whole truth.
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench) — *Even a bowl of soup can land someone in front of a judge.* A pixel-art courtroom game: read the evidence, question defendants, and decide who walks and who serves a sentence.
-- [The Relative](https://brok3nbydesign.com/games/the-relative) — A point-and-click adventure about an ordinary week that refuses to stay ordinary.
+- [The Relative](https://brok3nbydesign.com/games/the-relative) — *An ordinary week that refuses to stay ordinary.* A point-and-click mystery with a dark sense of humor.
 - [Party Wall](https://brok3nbydesign.com/games/party-wall) — *You got half the house. She got the light switch.* A small, funny story game about two siblings, one house, and the brick wall down the middle of it.
 - [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker) — *Everybody on the lake got the wrong parcel.* A silly game about parcels, boats and people who should have checked the label.
 
@@ -39,7 +39,16 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**31 Dec 2026**
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): Not sure which hand beats which? A button at the table shows them all in order, with yours lit up.
+- studio: The About room has posters of what's out now: Boundary, the Graffiti wall, the Neighbor films and Squint.
+- studio: On the Studio Updates page, you pick a game by its round picture now.
+- studio: The Press page fits on a phone now.
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): Everybody who speaks in the game has a recorded voice now.
+
 **30 Dec 2026**
+- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): The game has its own web page now, with pictures and a job advert for a judge that you can sign.
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A round of balancing, and the table is clearer about who won.
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): Some of the cards are bigger now, and easy to read at a glance.
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): A new Gallery, for looking back at people you've met and films you've seen.
 - [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): A lot more of the cast can talk now, and more voices are on the way.
@@ -76,12 +85,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 **25 Dec 2026**
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The game's website now has sound: try the glass dice, the playable hand and the card pack.
 - studio: Studio Updates has a new timeline: pick a day from the past month to see what moved.
-
-**24 Dec 2026**
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The game's page here has a new trailer, new screenshots, new text and a button for the Steam reminder.
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The new gameplay trailer is on the game's website, where you can also sign up for an email when the Steam page opens.
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): A new practice round to help players learn, and a round of polish.
-- [WRFM Radio](https://brok3nbydesign.com/games/wrfm): New video: WRFM 97.1 in 60 seconds, the radio station for people who code.
 
 <!-- UPDATES-END -->
 
