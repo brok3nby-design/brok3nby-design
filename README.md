@@ -39,8 +39,18 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**1 Jan 2027**
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): A lot more recorded sounds are in the game.
+- studio: The updates are easier to read: bigger, brighter words.
+
 **31 Dec 2026**
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): Not sure which hand beats which? A button at the table shows them all in order, with yours lit up.
+- [Party Wall](https://brok3nbydesign.com/games/party-wall): The game has its own page on the site now, with a wall you can knock on.
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): Everything you can press makes a sound now.
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The numbers on the score cards are much bigger.
+- studio: Every game on the Workbench shows its own updates on its page now.
+- studio: The crate on the Games page holds only the games being worked on, and a little TV shows each cover.
+- studio: The updates on the front page match the Studio Updates page now.
+- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The rules are easier to check at the table now.
 - studio: The About room has posters of what's out now: Boundary, the Graffiti wall, the Neighbor films and Squint.
 - studio: On the Studio Updates page, you pick a game by its round picture now.
 - studio: The Press page fits on a phone now.
@@ -81,10 +91,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): New settings, larger text sizes and a calmer main menu.
 - [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Clearer screens, and a round of polish.
 - [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): New rewards for players to earn.
-
-**25 Dec 2026**
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): The game's website now has sound: try the glass dice, the playable hand and the card pack.
-- studio: Studio Updates has a new timeline: pick a day from the past month to see what moved.
 
 <!-- UPDATES-END -->
 
