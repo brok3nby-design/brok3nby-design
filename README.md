@@ -39,7 +39,16 @@ Small free tools for other makers. Each one does one job well. → [brok3nbydesi
 
 _Short notes on the games being built right now, newest first. Full list: [brok3nbydesign.com/updates](https://brok3nbydesign.com/updates)._
 
+**2 Jan 2027**
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): Bigger screens, with bigger text and pictures.
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): The music stays on each tune for longer.
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): The main menu has the right year on it.
+
 **1 Jan 2027**
+- new-game: A new game is in the works.
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): There's more music in the game.
+- [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): A proper pause screen, and separate volume settings for music, voices and effects.
+- studio: The Glass & Fortune and Party Wall trailers play on the little TV on the Games page now, full screen if you like.
 - [Return to Sinker](https://brok3nbydesign.com/games/return-to-sinker): A lot more recorded sounds are in the game.
 - studio: The updates are easier to read: bigger, brighter words.
 
@@ -86,11 +95,6 @@ _Short notes on the games being built right now, newest first. Full list: [brok3
 - studio: The studio desk has its own page now, with a lot more room to poke around.
 - studio: The Games page is sorted better, and there is a new corner for things that turn up out of nowhere.
 - [Party Wall](https://brok3nbydesign.com/games/party-wall): Meet Party Wall, a small story game about two siblings and the wall between them. It has its own page now.
-
-**26 Dec 2026**
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): New settings, larger text sizes and a calmer main menu.
-- [By Order of the Bench](https://brok3nbydesign.com/games/by-order-of-the-bench): Clearer screens, and a round of polish.
-- [Glass & Fortune](https://brok3nbydesign.com/games/glass-and-fortune): New rewards for players to earn.
 
 <!-- UPDATES-END -->
 
